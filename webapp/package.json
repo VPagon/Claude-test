@@ -1,0 +1,17 @@
+{
+  "name": "azure-sql-query-console",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web console for running SQL queries against Azure SQL Database, authenticated with Microsoft Entra ID.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mssql": "^11.0.1"
+  }
+}

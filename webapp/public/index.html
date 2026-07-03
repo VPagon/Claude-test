@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Azure SQL Query Console</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Azure SQL Query Console</h1>
+    <div id="userBox" class="user-box">
+      <span id="userName">Loading…</span>
+      <a href="/.auth/logout" class="signout">Sign out</a>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="connection">
+      <label>
+        Server
+        <input id="server" type="text" placeholder="myserver.database.windows.net" autocomplete="off" />
+      </label>
+      <label>
+        Database
+        <input id="database" type="text" placeholder="mydatabase" autocomplete="off" />
+      </label>
+    </section>
+
+    <section class="query">
+      <textarea id="sql" rows="6" spellcheck="false" placeholder="SELECT TOP 100 * FROM your_table;"></textarea>
+      <div class="actions">
+        <button id="runBtn">Run query</button>
+        <span id="status" class="status"></span>
+      </div>
+    </section>
+
+    <section id="errorBox" class="error hidden"></section>
+
+    <section id="results" class="results"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
